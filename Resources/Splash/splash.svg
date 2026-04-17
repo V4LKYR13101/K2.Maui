@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 456">
+  <!-- minimal dot, invisible against black bg — animated splash handled by SplashPage.cs -->
+  <circle cx="228" cy="228" r="1" fill="#000000"/>
+</svg>
